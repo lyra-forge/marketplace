@@ -3,6 +3,20 @@
 A marketplace for [Claude Code](https://code.claude.com) and Codex. Add it once,
 then install a compatible plugin from inside your harness or its CLI.
 
+## Choose by the work
+
+This catalog distributes agent plugins, not a general directory of MCP
+servers. Start with the task you need help with:
+
+- Explore an unfamiliar tool or decide what transfers: [Yoinker](#yoinker).
+- Build a sourced research notebook: [flip](#flip).
+- Check known dataset pitfalls before analysis: [ergo](#ergo).
+- Choose or critique a chart: [vizier](#vizier).
+- Draw a system or plan on a shared canvas: [toucan](#toucan).
+- Inspect, install, or maintain agent skills: [Spindle](#spindle).
+- Decide whether a behavior belongs in code or a model: [chip-contract](#chip-contract).
+- Review Claude Code transcripts for LLM verbal tics: [LLM Bingo](#llm-bingo).
+
 ## Install in Claude Code
 
 ```
@@ -85,6 +99,7 @@ network access; the Codex catalog uses the same HTTPS source convention.
 
 ## Plugins
 
+<a id="spindle"></a>
 ### [spindle](https://github.com/lavallee/spindle)
 
 ```text
@@ -104,6 +119,7 @@ The plugin contains a small operator plus a deterministic launcher for the exact
 pinned Spindle source. It requires Python 3.11 or newer, but no separate Python
 package installation.
 
+<a id="flip"></a>
 ### [flip](https://github.com/lavallee/flip)
 
 ```text
@@ -138,6 +154,7 @@ is `flip-notebook`:
 uv tool install flip-notebook      # or: pipx install flip-notebook
 ```
 
+<a id="vizier"></a>
 ### [vizier](https://github.com/lavallee/vizier)
 
 ```text
@@ -169,6 +186,7 @@ colorblind-safe palettes all work offline. Corpus-backed LLM critique is an
 opt-in extra. If `uvx` is on PATH, the MCP server runs without the separate
 install; `vizier doctor` reports what's live.
 
+<a id="ergo"></a>
 ### [ergo](https://github.com/lavallee/ergo)
 
 ```text
@@ -206,6 +224,7 @@ curl -sSLo tools/ergo.py https://raw.githubusercontent.com/lavallee/ergo/main/to
 [The background](https://lavallee.github.io/ergo/review/) — what the benchmark
 record shows about models doing data work, and why this is worth writing down.
 
+<a id="llm-bingo"></a>
 ### [llm-bingo](https://github.com/lavallee/llm-bingo)
 
 ```text
@@ -225,6 +244,7 @@ Formerly `claude-bingo`: Claude Code now reserves plugin names that start with
 `claude-`. If you installed it under the old name, remove that and install
 `llm-bingo`.
 
+<a id="yoinker"></a>
 ### [yoinker](https://github.com/lavallee/yoinker)
 
 ```text
@@ -245,6 +265,7 @@ One skill, no service, no package dependency, and no automatic implementation.
 A recommendation remains evidence-linked advice rather than permission to
 install, merge, publish, or change production.
 
+<a id="chip-contract"></a>
 ### [chip-contract](https://github.com/lavallee/chip)
 
 ```text
@@ -268,6 +289,7 @@ The skills ship inside the `chipspec` Python package too (`import chip`);
 the plugin is the same bytes. No service, no credentials; `chip` and
 `chipsocket` are CLIs over local packages and receipts.
 
+<a id="toucan"></a>
 ### [toucan](https://github.com/lavallee/toucan)
 
 ```text

@@ -1,4 +1,5 @@
 import json
+import re
 import unittest
 from pathlib import Path
 
@@ -62,6 +63,22 @@ class MarketplaceParityTests(unittest.TestCase):
         self.assertIn("/plugin marketplace update lyra-forge", self.readme)
         self.assertIn("/plugin update vizier@lyra-forge", self.readme)
         self.assertIn("codex plugin marketplace upgrade lyra-forge", self.readme)
+
+    def test_task_first_routes_cover_catalog_and_link_to_plugin_sections(self):
+        task_index = self.readme.split("## Choose by the work", 1)[1].split(
+            "## Install in Claude Code", 1
+        )[0]
+        linked_plugins = {
+            name
+            for name in (entry["name"] for entry in self.claude["plugins"])
+            if f"](#{name})" in task_index
+        }
+        catalog_plugins = {entry["name"] for entry in self.claude["plugins"]}
+        self.assertEqual(linked_plugins, catalog_plugins)
+        for name in catalog_plugins:
+            with self.subTest(plugin=name):
+                self.assertIn(f'<a id="{name}"></a>', self.readme)
+                self.assertRegex(self.readme, rf"(?m)^### \[{re.escape(name)}\]")
 
 
 if __name__ == "__main__":
