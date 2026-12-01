@@ -145,7 +145,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/lavallee/toucan.git",
-        "sha": "43e58f2f8782aba060ace1f34cdbd83bc91eeb1d"
+        "sha": "5d40e55f5fec2b56ba94ab863b0faf39bcd9bd8b"
       },
       "license": "MIT",
       "category": "productivity",
