@@ -97,7 +97,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/lavallee/toucan.git",
-        "sha": "5d40e55f5fec2b56ba94ab863b0faf39bcd9bd8b"
+        "sha": "54cdfdb7a8febcfd97233198c822f52dca6fc778"
       },
       "policy": {
         "installation": "AVAILABLE",
