@@ -55,6 +55,19 @@
       "category": "Research"
     },
     {
+      "name": "kickstand",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/lavallee/kickstand.git",
+        "sha": "f5ea56c1330a8e3b5906269e469a38143a0583e4"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Research"
+    },
+    {
       "name": "llm-bingo",
       "source": {
         "source": "url",

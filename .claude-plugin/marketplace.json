@@ -83,6 +83,26 @@
       ]
     },
     {
+      "name": "kickstand",
+      "displayName": "Kickstand",
+      "description": "Find what others have learned about public datasets and share what you confirm.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/lavallee/kickstand.git",
+        "sha": "f5ea56c1330a8e3b5906269e469a38143a0583e4"
+      },
+      "license": "MIT",
+      "category": "research",
+      "keywords": [
+        "data",
+        "datasets",
+        "documentation",
+        "data-journalism",
+        "open-data",
+        "provenance"
+      ]
+    },
+    {
       "name": "llm-bingo",
       "displayName": "LLM Bingo",
       "description": "Generate a bingo board of LLM verbal tics and score it against your local Claude Code transcripts.",

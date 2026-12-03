@@ -169,6 +169,22 @@ colorblind-safe palettes all work offline. Corpus-backed LLM critique is an
 opt-in extra. If `uvx` is on PATH, the MCP server runs without the separate
 install; `vizier doctor` reports what's live.
 
+### [Kickstand](https://kickstand.fyi/)
+
+Kickstand is a shared reference for what people have learned about public
+datasets. Check how a release behaves before using it, and share what you
+confirm. Kickstand reads existing Ergo data pages.
+
+```text
+/plugin install kickstand@lyra-forge
+```
+
+```bash
+codex plugin add kickstand@lyra-forge
+```
+
+[Browse the public directory](https://github.com/lavallee/kickstand-directory#browse-datasets).
+
 ### [ergo](https://github.com/lavallee/ergo)
 
 ```text
