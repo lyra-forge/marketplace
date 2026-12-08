@@ -10,7 +10,7 @@ then install a compatible plugin from inside your harness or its CLI.
 /plugin install spindle@lyra-forge
 /plugin install flip@lyra-forge
 /plugin install vizier@lyra-forge
-/plugin install ergo@lyra-forge
+/plugin install kickstand@lyra-forge
 /plugin install llm-bingo@lyra-forge
 /plugin install yoinker@lyra-forge
 /plugin install chip-contract@lyra-forge
@@ -19,7 +19,7 @@ then install a compatible plugin from inside your harness or its CLI.
 
 Install only the plugins you want, then start a new session. Bundled skills use
 `/plugin:skill` names: for example, `/spindle:spindle`,
-`/flip:notebook-create`, `/vizier:chart-design`, `/ergo:ergo`, and
+`/flip:notebook-create`, `/vizier:chart-design`, `/kickstand:kickstand`, and
 `/llm-bingo:bingo`. Yoinker is `/yoinker:yoinker`; chip is `/chip-contract:chip-socket` and `/chip-contract:chip-candidate`; toucan is `/toucan:toucan`. Once Spindle sets up its
 project-local operator, a subsequent session can use the shorter `/spindle`.
 
@@ -30,7 +30,7 @@ codex plugin marketplace add lyra-forge/marketplace
 codex plugin add spindle@lyra-forge
 codex plugin add flip@lyra-forge
 codex plugin add vizier@lyra-forge
-codex plugin add ergo@lyra-forge
+codex plugin add kickstand@lyra-forge
 codex plugin add llm-bingo@lyra-forge
 codex plugin add yoinker@lyra-forge
 codex plugin add chip-contract@lyra-forge
@@ -39,7 +39,7 @@ codex plugin add toucan@lyra-forge
 
 Install only the plugins you want, then start a new Codex session. Bundled
 skills use `$plugin:skill` names: for example, `$spindle:spindle`,
-`$flip:notebook-create`, `$vizier:chart-design`, `$ergo:ergo`, and
+`$flip:notebook-create`, `$vizier:chart-design`, `$kickstand:kickstand`, and
 `$llm-bingo:bingo`. Yoinker is `$yoinker:yoinker`; chip is `$chip-contract:chip-socket` and `$chip-contract:chip-candidate`; toucan is `$toucan:toucan`. Once Spindle sets up its
 project-local operator, a subsequent session can use the shorter `$spindle`.
 
@@ -183,44 +183,7 @@ confirm. Kickstand reads existing Ergo data pages.
 codex plugin add kickstand@lyra-forge
 ```
 
-[Browse the public directory](https://github.com/lavallee/kickstand-directory#browse-datasets).
-
-### [ergo](https://github.com/lavallee/ergo)
-
-```text
-# Claude Code
-/plugin install ergo@lyra-forge
-
-# Codex
-codex plugin add ergo@lyra-forge
-```
-
-Dataset pitfalls, written down. Every dataset has quirks, mislabelings and
-decisions that will bite you, and publishers usually document them — somewhere
-the download never points to. ergo teaches your agent to go looking before it
-touches the data, to record what it learns as a checkable page, and to offer
-the public-safe part back so the next person does not pay for the same lesson.
-
-One skill covers two roles. It works with data pages — reading known issues
-before writing a loader, honouring the ones that constrain what may honestly be
-said, and registering new ones at discovery — and recovers a page from code
-that already parses the data, starting with tests, fixtures, and NEWS files
-before reaching for the parser.
-
-A data page is one markdown file per dataset carrying TOML blocks: a manifest,
-a registry of issues each scoped to the years and columns it touches, the
-practices that say what may be computed, and the publisher's own words quoted
-with a date. Plain files, no services.
-
-The skills drive the `ergo` validator, which is a single dependency-free file
-you copy into your repository rather than install:
-
-```bash
-curl -sSLo tools/ergo.py https://raw.githubusercontent.com/lavallee/ergo/main/tools/ergo.py
-```
-
-[The background](https://lavallee.github.io/ergo/review/) — what the benchmark
-record shows about models doing data work, and why this is worth writing down.
+[Browse the public directory](https://kickstand.fyi/directory/).
 
 ### [llm-bingo](https://github.com/lavallee/llm-bingo)
 
