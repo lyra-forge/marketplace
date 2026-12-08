@@ -13,7 +13,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/lavallee/spindle.git",
-        "sha": "42fc5d3b7e4975b4d76d0ba78191663a4595bea9"
+        "sha": "c99b9ff04d683f37bf79e71021ad4225ceaa0a3d"
       },
       "license": "MIT",
       "category": "productivity",
@@ -30,7 +30,8 @@
       "description": "Teaches your agent custody, grading, and corroboration discipline for research: you direct the work in conversation, flip keeps the durable, auditable notebook. Seven skills covering the notebook lifecycle.",
       "source": {
         "source": "url",
-        "url": "https://github.com/lavallee/flip.git"
+        "url": "https://github.com/lavallee/flip.git",
+        "sha": "53498dbf5be27ca7f2a1ffd916ef0ff5d912161d"
       },
       "license": "MIT",
       "category": "research",
@@ -49,7 +50,8 @@
       "description": "Steers agents toward good data visualization: pick the chart form from the reader's question rather than from habit, answer the honesty checks a newsroom would ask, and critique a finished chart against 43 documented forms and a corpus of critical writing.",
       "source": {
         "source": "url",
-        "url": "https://github.com/lavallee/vizier.git"
+        "url": "https://github.com/lavallee/vizier.git",
+        "sha": "b2c969e9244487c0d98b263927ba0073c4ba15ba"
       },
       "license": "MIT",
       "category": "productivity",
@@ -63,33 +65,13 @@
       ]
     },
     {
-      "name": "ergo",
-      "displayName": "ergo — dataset pitfalls, written down",
-      "description": "Teaches your agent to look for what is already known about a dataset before touching it, to record what it learns in a checkable format, and to offer the public-safe part back. One skill covers working with data pages and recovering one from code that already parses the data.",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/lavallee/ergo.git",
-        "sha": "1d379439f3f18bd53eb8304ada6f6ab59d49cafe"
-      },
-      "license": "MIT",
-      "category": "research",
-      "keywords": [
-        "data",
-        "datasets",
-        "documentation",
-        "data-journalism",
-        "open-data",
-        "provenance"
-      ]
-    },
-    {
       "name": "kickstand",
       "displayName": "Kickstand",
       "description": "Find what others have learned about public datasets and share what you confirm.",
       "source": {
         "source": "url",
         "url": "https://github.com/lavallee/kickstand.git",
-        "sha": "02987697e49ba0f43cdd7556dfa9eba9de585729"
+        "sha": "08393bfe083f431fe5caf1b933ce0e8828d6434c"
       },
       "license": "MIT",
       "category": "research",
@@ -108,7 +90,8 @@
       "description": "Generate a bingo board of LLM verbal tics and score it against your local Claude Code transcripts.",
       "source": {
         "source": "url",
-        "url": "https://github.com/lavallee/llm-bingo.git"
+        "url": "https://github.com/lavallee/llm-bingo.git",
+        "sha": "d42804f29e74c266958e11dc0393040310a6309b"
       },
       "license": "MIT",
       "category": "fun",
@@ -125,7 +108,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/lavallee/yoinker.git",
-        "sha": "bee8517f1f84d53b9d57377bd63c7be22cc70900"
+        "sha": "67c00b931451cb7d74659362dc5ae72189b27a7b"
       },
       "license": "MIT",
       "category": "research",
@@ -144,7 +127,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/lavallee/chip.git",
-        "sha": "61c0eea5c2d467a2a6a8153ea566e58c99e1c5da"
+        "sha": "7ab04bae392b5666e6eb9eed73c142951e6930f8"
       },
       "license": "MIT",
       "category": "productivity",
