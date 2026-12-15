@@ -51,7 +51,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/lavallee/vizier.git",
-        "sha": "8d7c157e2d794d1d40c5a1afa2a405f11ae40c43"
+        "sha": "f1fec8ac358692b68af9a86b6c0e2749ae8168ba"
       },
       "license": "MIT",
       "category": "productivity",
