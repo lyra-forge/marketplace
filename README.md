@@ -163,9 +163,9 @@ is `datavizier`:
 uv tool install datavizier      # or: pip install datavizier
 ```
 
-The core needs no keys and no network: form recommendation, the journalism
-checks, the pattern library, structural analysis of a rendered chart, and
-colorblind-safe palettes all work offline. Corpus-backed LLM critique is an
+The core needs no keys and no network: `explore` and `show` (which checks your
+claim against the rows and draws what it needs), the honesty critic for a
+rendered chart, the pattern library, and validated color all work offline. Corpus-backed LLM critique is an
 opt-in extra. If `uvx` is on PATH, the MCP server runs without the separate
 install; `vizier doctor` reports what's live.
 
