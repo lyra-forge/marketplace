@@ -108,7 +108,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/lavallee/yoinker.git",
-        "sha": "67c00b931451cb7d74659362dc5ae72189b27a7b"
+        "sha": "9ea995a302ceda6bf6c372152a25bd52fce013df"
       },
       "license": "MIT",
       "category": "research",
