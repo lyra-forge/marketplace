@@ -74,7 +74,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/lavallee/yoinker.git",
-        "sha": "9ea995a302ceda6bf6c372152a25bd52fce013df"
+        "sha": "13dcc74bb0081388ed9a542c8cdca649c62d68c7"
       },
       "policy": {
         "installation": "AVAILABLE",
