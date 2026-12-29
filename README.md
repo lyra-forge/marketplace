@@ -1,7 +1,9 @@
 # Lyra Forge — agent plugins
 
 A marketplace for [Claude Code](https://code.claude.com) and Codex. Add it once,
-then install a compatible plugin from inside your harness or its CLI.
+then install a compatible plugin from inside your harness or its CLI. The tools
+behind these plugins, and the rest of the family, are at
+[lyra-forge.com/open-source](https://lyra-forge.com/open-source/).
 
 ## Install in Claude Code
 
